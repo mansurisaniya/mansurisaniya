@@ -13,7 +13,7 @@ I am an **Integrated M.Sc. Computer Science** student at Gujarat University with
 My technical focus centers on leveraging **Python** to build intelligent software systems, integrating Large Language Models (LLMs), developing machine learning workflows, and exploring Computer Vision applications. I am actively seeking **AI/ML Internships and Placement Opportunities** where I can solve real-world problems using data-driven and AI methodologies.
 
 * 🎓 **Education**: Integrated M.Sc. in Computer Science — Rollwala Computer Center, Gujarat University
-* 🎯 **Career Target**: AI / ML Engineer, Computer Vision Intern, Data Scientist
+* 🎯 **Career Target**: AI / ML Engineer
 * 🐍 **Core Language**: Python (Primary tool for ML pipelines, AI integration & scripting)
 * 🚀 **Key Focus Areas**: Machine Learning, Deep Learning, Natural Language Processing, Computer Vision, AI Applications
 
@@ -24,7 +24,6 @@ My technical focus centers on leveraging **Python** to build intelligent softwar
 ### 🧠 AI / Machine Learning & Computer Vision
 * **Core Machine Learning**: Scikit-Learn, Supervised/Unsupervised Learning, Model Evaluation, Data Preprocessing
 * **Deep Learning & Computer Vision**: TensorFlow (Fundamentals), Neural Networks, OpenCV (Image Processing)
-* **Generative AI & LLMs**: Google Gemini API Integration, Prompt Engineering, Retrieval Workflows
 * **Data Science & Analytics**: Pandas, NumPy, Matplotlib, Data Manipulation & Visualization
 
 ### 💻 Software Development & Systems
